@@ -1,0 +1,7 @@
+.env
+config/models.json
+.venv/
+__pycache__/
+*.pyc
+results/raw/*
+!results/raw/.gitkeep

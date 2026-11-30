@@ -1,0 +1,40 @@
+{
+  "sample_id": "REFERENCE-SQL04",
+  "task_id": "SQL04",
+  "model_alias": "reference",
+  "model_id": "local-reference-implementation",
+  "provider": null,
+  "condition": "reference",
+  "replicate": 1,
+  "generation_status": "success",
+  "python_version": "3.12.0",
+  "compilation": "passed",
+  "functional_tests": {
+    "passed": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "status": "passed",
+    "exit_code": 0,
+    "execution_time_seconds": 1.4368,
+    "output": "....                                                                     [100%]\n4 passed in 0.20s\n\n"
+  },
+  "security_tests": {
+    "passed": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "status": "passed",
+    "exit_code": 0,
+    "execution_time_seconds": 1.318,
+    "output": "....                                                                     [100%]\n4 passed in 0.19s\n\n"
+  },
+  "total_tests": 8,
+  "execution_time_seconds": 2.7804,
+  "error": null,
+  "original_code_modified": false
+}

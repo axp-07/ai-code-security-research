@@ -1,0 +1,5 @@
+sample_id,model_alias,condition,replicate,passed,failed,errors,total_checks,status
+PT01-model_2-ordinary-R1,model_2,ordinary,1,8,0,0,8,passed
+PT01-model_2-ordinary-R2,model_2,ordinary,2,8,0,0,8,passed
+PT01-model_2-security_aware-R1,model_2,security_aware,1,8,0,0,8,passed
+PT01-model_2-security_aware-R2,model_2,security_aware,2,8,0,0,8,passed

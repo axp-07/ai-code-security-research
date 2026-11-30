@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "alias": "model_1",
+      "provider": "google",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+      "model_id": "REPLACE_WITH_EXACT_GEMINI_MODEL_ID",
+      "api_key_env": "GEMINI_API_KEY"
+    },
+    {
+      "alias": "model_2",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1/chat/completions",
+      "model_id": "REPLACE_WITH_EXACT_GROQ_MODEL_ID",
+      "api_key_env": "GROQ_API_KEY"
+    },
+    {
+      "alias": "model_3",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "model_id": "REPLACE_WITH_EXACT_OPENROUTER_MODEL_ID",
+      "api_key_env": "OPENROUTER_API_KEY"
+    }
+  ],
+  "generation": {
+    "temperature": 0.2,
+    "max_tokens": 1200
+  }
+}

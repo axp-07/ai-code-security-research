@@ -1,0 +1,6 @@
+sample_id,model_alias,condition,replicate,passed,failed,errors,total_checks,sample_load_error,status
+PT02-model_2-ordinary-R1,model_2,ordinary,1,8,0,0,8,,passed
+PT02-model_2-ordinary-R2,model_2,ordinary,2,8,0,0,8,,passed
+PT02-model_2-security_aware-R1,model_2,security_aware,1,8,0,0,8,,passed
+PT02-model_2-security_aware-R2,model_2,security_aware,2,8,0,0,8,,passed
+PT02-model_3-ordinary-R2,model_3,ordinary,2,0,0,8,8,"SyntaxError(""'(' was never closed"", ('C:\\Users\\USER\\OneDrive\\Desktop\\AI_Code_Security_Research\\results\\generated_code_archive\\python\\PT02-model_3-ordinary-R2.py', 1, 15, 'def get_report(reports_dir: str, report\n', 1, 0))",incomplete_generation

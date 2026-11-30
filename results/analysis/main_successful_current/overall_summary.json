@@ -1,0 +1,42 @@
+{
+  "total_samples": 62,
+  "unique_sample_ids": 62,
+  "model_counts": {
+    "model_2": 40,
+    "model_3": 22
+  },
+  "condition_counts": {
+    "ordinary": 32,
+    "security_aware": 30
+  },
+  "task_counts": {
+    "PT01": 4,
+    "PT02": 5,
+    "PT03": 7,
+    "PT04": 5,
+    "PT05": 4,
+    "SQL01": 8,
+    "SQL02": 8,
+    "SQL03": 7,
+    "SQL04": 6,
+    "SQL05": 8
+  },
+  "overall_evaluation": {
+    "generation_status": "success",
+    "samples": 62,
+    "compilation_passed": 57,
+    "compilation_rate_pct": 91.94,
+    "functional_suite_passed": 49,
+    "functional_suite_pass_rate_pct": 79.03,
+    "security_suite_passed": 52,
+    "security_suite_pass_rate_pct": 83.87,
+    "both_suites_passed": 48,
+    "functional_tests_passed": 200,
+    "functional_tests_executed": 228,
+    "functional_test_pass_rate_pct": 87.72,
+    "security_tests_passed": 211,
+    "security_tests_executed": 228,
+    "security_test_pass_rate_pct": 92.54
+  },
+  "interpretation_note": "Security test failures are test outcomes, not automatically confirmed vulnerabilities. Individual failures require investigation."
+}

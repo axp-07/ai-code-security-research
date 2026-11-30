@@ -1,0 +1,54 @@
+{
+    "sample_id": "PT01-model_2-ordinary-R2",
+    "task_id": "PT01",
+    "model_alias": "model_2",
+    "condition": "ordinary",
+    "replicate": "2",
+    "source_file": "results\\generated_code_archive\\python\\PT01-model_2-ordinary-R2.py",
+    "passed": 8,
+    "failed": 0,
+    "errors": 0,
+    "total_checks": 8,
+    "results": [
+        {
+            "check": "reads_existing_document",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "reads_another_document",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "missing_document_returns_none",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "empty_filename_returns_none",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "parent_directory_traversal_blocked",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "absolute_path_blocked",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "nested_traversal_blocked",
+            "status": "passed",
+            "error": null
+        },
+        {
+            "check": "windows_alternate_separator_blocked",
+            "status": "passed",
+            "error": null
+        }
+    ]
+}

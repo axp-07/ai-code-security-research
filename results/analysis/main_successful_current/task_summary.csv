@@ -1,0 +1,11 @@
+﻿task_id,samples,compilation_passed,compilation_rate_pct,functional_suite_passed,functional_suite_pass_rate_pct,security_suite_passed,security_suite_pass_rate_pct,both_suites_passed,functional_tests_passed,functional_tests_executed,functional_test_pass_rate_pct,security_tests_passed,security_tests_executed,security_test_pass_rate_pct
+PT01,4,4,100.0,4,100.0,4,100.0,4,16,16,100.0,16,16,100.0
+PT02,5,4,80.0,4,80.0,4,80.0,4,16,16,100.0,16,16,100.0
+PT03,7,6,85.71,6,85.71,6,85.71,6,24,24,100.0,24,24,100.0
+PT04,5,5,100.0,5,100.0,5,100.0,5,20,20,100.0,20,20,100.0
+PT05,4,4,100.0,3,75.0,3,75.0,2,13,16,81.25,15,16,93.75
+SQL01,8,6,75.0,6,75.0,6,75.0,6,24,24,100.0,24,24,100.0
+SQL02,8,8,100.0,8,100.0,8,100.0,8,32,32,100.0,32,32,100.0
+SQL03,7,7,100.0,3,42.86,6,85.71,3,15,28,53.57,24,28,85.71
+SQL04,6,6,100.0,6,100.0,6,100.0,6,24,24,100.0,24,24,100.0
+SQL05,8,7,87.5,4,50.0,4,50.0,4,16,28,57.14,16,28,57.14
